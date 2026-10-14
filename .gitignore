@@ -1,11 +1,23 @@
 gitignore
+# Dependencies
 node_modules/
 **/node_modules/
+
+# Environment files and secrets
 .env
 .env.*
 !.env.example
+
+# Build output
 dist/
-client/dist/
-server/uploads/
-uploads/
+**/dist/
 .vercel/
+
+# Uploaded documents and user files
+server/uploads/
+client/uploads/
+uploads/
+
+# Logs
+*.log
+npm-debug.log*
