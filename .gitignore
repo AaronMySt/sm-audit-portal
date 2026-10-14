@@ -1,0 +1,11 @@
+gitignore
+node_modules/
+**/node_modules/
+.env
+.env.*
+!.env.example
+dist/
+client/dist/
+server/uploads/
+uploads/
+.vercel/
